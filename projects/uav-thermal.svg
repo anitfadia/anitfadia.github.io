@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="uavBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120c1f"/>
+      <stop offset="100%" stop-color="#210f36"/>
+    </linearGradient>
+    <radialGradient id="heatSig" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="25%" stop-color="#f59e0b"/>
+      <stop offset="60%" stop-color="#ec4899"/>
+      <stop offset="85%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#uavBg)"/>
+
+  <!-- HUD Crosshairs & Reticles -->
+  <g stroke="#a855f7" stroke-opacity="0.3" stroke-width="1">
+    <circle cx="400" cy="225" r="140" fill="none"/>
+    <circle cx="400" cy="225" r="70" fill="none"/>
+    <line x1="400" y1="40" x2="400" y2="410"/>
+    <line x1="120" y1="225" x2="680" y2="225"/>
+  </g>
+
+  <!-- Top bar -->
+  <rect x="50" y="30" width="700" height="34" rx="6" fill="#2e1065" stroke="#c084fc" stroke-opacity="0.3"/>
+  <circle cx="70" cy="47" r="4.5" fill="#ec4899"/>
+  <text x="85" y="52" fill="#e9d5ff" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1">UAV THERMAL VISION // CLAHE ENHANCED HUMAN DETECTION</text>
+  <text x="730" y="52" fill="#a855f7" font-family="monospace" font-size="10" font-weight="bold" text-anchor="end">ALT: 120M Â· IR-850NM</text>
+
+  <!-- Simulated CLAHE thermal false color region -->
+  <ellipse cx="400" cy="230" rx="90" ry="120" fill="url(#heatSig)"/>
+
+  <!-- Bounding Box around Detected Target -->
+  <rect x="330" y="130" width="140" height="190" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-dasharray="8,6"/>
+  
+  <!-- Bounding Box Corners -->
+  <path d="M 320 150 L 320 120 L 350 120" fill="none" stroke="#22c55e" stroke-width="3"/>
+  <path d="M 450 120 L 480 120 L 480 150" fill="none" stroke="#22c55e" stroke-width="3"/>
+  <path d="M 320 300 L 320 330 L 350 330" fill="none" stroke="#22c55e" stroke-width="3"/>
+  <path d="M 450 330 L 480 330 L 480 300" fill="none" stroke="#22c55e" stroke-width="3"/>
+
+  <!-- Tag Label -->
+  <rect x="330" y="96" width="190" height="26" rx="4" fill="#22c55e"/>
+  <text x="340" y="113" fill="#000000" font-family="monospace" font-size="10" font-weight="bold">&#9632; TARGET: HUMAN [98.4%]</text>
+
+  <!-- Telemetry HUD items -->
+  <text x="70" y="120" fill="#c084fc" font-family="monospace" font-size="11">CLAHE TILE: 8x8</text>
+  <text x="70" y="140" fill="#94a3b8" font-family="monospace" font-size="10">CLIP LIMIT: 3.0</text>
+  <text x="70" y="160" fill="#94a3b8" font-family="monospace" font-size="10">FPS: 42.6</text>
+  <text x="70" y="180" fill="#22c55e" font-family="monospace" font-size="10">STATUS: TRACKING</text>
+</svg>

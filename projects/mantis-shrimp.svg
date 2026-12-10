@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="mantisBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151208"/>
+      <stop offset="100%" stop-color="#261d09"/>
+    </linearGradient>
+    <radialGradient id="impactGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#eab308" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#f97316" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#mantisBg)"/>
+
+  <!-- Top bar -->
+  <rect x="50" y="30" width="700" height="34" rx="6" fill="#362507" stroke="#eab308" stroke-opacity="0.3"/>
+  <circle cx="70" cy="47" r="4.5" fill="#eab308"/>
+  <text x="85" y="52" fill="#fef08a" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1">MANTIS SHRIMP DACTYL CLUB // STRIKE KINEMATICS MODEL</text>
+  <text x="730" y="52" fill="#eab308" font-family="monospace" font-size="10" font-weight="bold" text-anchor="end">PEAK ACCEL: 10,400 G</text>
+
+  <!-- Kinematic linkage diagram -->
+  <circle cx="200" cy="240" r="16" fill="#713f12" stroke="#facc15" stroke-width="2"/>
+  <line x1="200" y1="240" x2="340" y2="180" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="340" cy="180" r="18" fill="#a16207" stroke="#facc15" stroke-width="2"/>
+  
+  <line x1="340" y1="180" x2="480" y2="240" stroke="#f97316" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="480" cy="240" r="28" fill="#ca8a04" stroke="#ffffff" stroke-width="3"/>
+  <text x="480" y="244" fill="#ffffff" font-family="monospace" font-size="9" font-weight="bold" text-anchor="middle">DACTYL</text>
+
+  <!-- Impact & Cavitation Bubble -->
+  <circle cx="560" cy="240" r="60" fill="url(#impactGlow)"/>
+  <circle cx="560" cy="240" r="24" fill="none" stroke="#67e8f9" stroke-width="2" stroke-dasharray="3,3"/>
+  <text x="560" y="244" fill="#cffafe" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">CAVITATION</text>
+
+  <!-- Vector force arrows -->
+  <path d="M 480 240 L 580 240" stroke="#ef4444" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="530" y="228" fill="#ef4444" font-family="monospace" font-size="11" font-weight="bold">F = 1,500 N</text>
+
+  <!-- Physics parameters -->
+  <rect x="520" y="90" width="220" height="110" rx="6" fill="#1c1608" stroke="#ca8a04" stroke-opacity="0.3"/>
+  <text x="536" y="115" fill="#facc15" font-family="monospace" font-size="11" font-weight="bold">MODEL OUTPUTS</text>
+  <text x="536" y="140" fill="#cbd5e1" font-family="monospace" font-size="10">Velocity: 23 m/s (50 mph)</text>
+  <text x="536" y="160" fill="#cbd5e1" font-family="monospace" font-size="10">Duration: 2.7 milliseconds</text>
+  <text x="536" y="180" fill="#f97316" font-family="monospace" font-size="10">Bubble Collapse: 5,000 K</text>
+</svg>
